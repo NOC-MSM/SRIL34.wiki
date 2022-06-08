@@ -1,0 +1,3 @@
+Welcome to the SRIL34 wiki!
+
+This wiki describes the methods used to configure the SRIL34 model (physics only) and the SRIL34_FABM (passive tracers) configurations. 
