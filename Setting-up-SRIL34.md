@@ -66,7 +66,7 @@ Compile NEMO:
 cd $NEMO
 ./makenemo -n $CONFIG -r AMM12  -m X86_ARCHER2-Cray -j 16
 ```
-Copy over the [keys](https://github.com/NOC-MSM/SRIL34/tree/main/SRIL34_physics/EXTRA_TOOLS/CPP) and the ```MY_SRC``` directory (These are configured for the [SANH](https://github.com/NOC-MSM/SANH) model configuration, they are identical to those used for the **physics only** SRIL34 model):
+Copy over the [keys](https://github.com/NOC-MSM/SRIL34/tree/main/SRIL34_physics/EXTRA_TOOLS/CPP) and the [MY_SRC](https://github.com/NOC-MSM/SRIL34/tree/main/SRIL34_physics/MY_SRC) directory (These are configured for the [SANH](https://github.com/NOC-MSM/SANH) model configuration, they are identical to those used for the **physics only** SRIL34 model):
 
 ```
 cd $CDIR/$CONFIG
