@@ -164,4 +164,5 @@ The PDF is generated in the repo directory.
 
 
 If you are in NOCL, log into the livljobs server with ```ssh -X livljobs```, and after editing the pages and activating your conda environment, load the libraries with ``` module load wkhtmltopdf/0.12.6``` and run:
+
  ```python wikidoc.py /packages/modules/apps/wkhtmltopdf/0.12.6/local/bin/wkhtmltopdf <path-to-wiki-repo>```
