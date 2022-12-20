@@ -1,4 +1,4 @@
-<!-- WIKIDOC CONFIG
+````<!-- WIKIDOC CONFIG
 --filename SRIL34_Nov22.pdf
 --page-size A4
 --margin-top 2cm
@@ -119,7 +119,7 @@ WIKIDOC TOCXSL -->
 Welcome to the SRIL34 wiki!
 ---------------------------
 
-This wiki describes the methods used to configure the SRIL34 model (physics only) and the SRIL34_ERSEM (passive tracers) configurations. 
+<p>This wiki describes the methods used to configure the SRIL34 model (physics only) and the SRIL34_ERSEM (passive tracers) configurations. </p>
 
 The SRIL34 model domain is of 1/60th degree resolution, based on GEBCO bathymetry. 
 It uses ERA5 forcing data and Copernicus (CMEMS) reanalysis data.  
