@@ -43,11 +43,8 @@ WIKIDOC HTMLFOOT -->
 <!-- the following WIKIDOC comments are optional -->
 
 <!-- WIKIDOC COVER
-<<<<<<< HEAD
 <div class='covertitle'><b>SRIL34</b> Documentation<br><span class='generated'>generated from https://github.com/NOC-MSM/SRIL34/wiki: ###_WIKIDOC_GENDATE_###</span></div>
-=======
-<div class='covertitle'><b>SRIL34</b> Documentation<br><span class='generated'>generated from https://github.com/NOC-MSM/SRIL34: ###_WIKIDOC_GENDATE_###</span></div>
->>>>>>> refs/remotes/origin/master
+
 WIKIDOC COVER -->
 
 <!-- WIKIDOC TOCXSL
@@ -119,7 +116,8 @@ WIKIDOC TOCXSL -->
 
 <!-- end of wikidoc config section -->
 
-# **Welcome to the SRIL34 wiki!**
+Welcome to the SRIL34 wiki!
+---------------------------
 
 This wiki describes the methods used to configure the SRIL34 model (physics only) and the SRIL34_ERSEM (passive tracers) configurations. 
 
